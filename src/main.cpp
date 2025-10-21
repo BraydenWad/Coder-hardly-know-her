@@ -102,9 +102,11 @@ void autonomous() {
 	intake.move(127);
 	chassis.setPose(55.668, 17.85, 270); // set starting position (x, y, theta)
 	chassis.moveToPoint(18.612, 22.597, 5000, {.maxSpeed = 50});
-	chassis.moveToPose(5.3, 45.8, 353,3000, {.minSpeed = 50});
+	chassis.moveToPose(5.7, 43, 353,3000, {.minSpeed = 50});
+	chassis.turnToHeading(310, 1000);
 	pros::delay(1500);
 	tongue.set_value(true);
+	chassis.moveToPose(5.3, 45, 353,3000, {.minSpeed = 50});
 	pros::delay(500);
 	chassis.moveToPoint(18.612, 22.597, 3000, {.forwards = false});
 	// chassis.turnToPoint(45, 49,1000);
