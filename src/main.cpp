@@ -103,20 +103,20 @@ void autonomous() {
 	chassis.setPose(55.668, 17.85, 270); // set starting position (x, y, theta)
 	chassis.moveToPoint(18.612, 22.597, 5000, {.maxSpeed = 50});
 	chassis.moveToPose(5.7, 43, 353,3000, {.minSpeed = 50});
-	chassis.turnToHeading(310, 1000);
-	pros::delay(1500);
+	chassis.moveToPose(5.2, 45, 353,3000, {.minSpeed = 50});
+	chassis.turnToHeading(330, 1000);
 	tongue.set_value(true);
-	chassis.moveToPose(5.3, 45, 353,3000, {.minSpeed = 50});
 	pros::delay(500);
+	chassis.moveToPose(5.2, 45.5, 353,1500, {.minSpeed = 50});
 	chassis.moveToPoint(18.612, 22.597, 3000, {.forwards = false});
-	// chassis.turnToPoint(45, 49,1000);
-	// chassis.moveToPoint(45, 49, 3000, {.minSpeed = 50});
-	// chassis.turnToHeading(95, 1000);
-	// chassis.moveToPoint(58, 49, 3000);
-	// pros::delay(1000);
-	// chassis.moveToPoint(25, 49.3,3000, {.forwards = false});
-	// pros::delay(1600);
-	// ballstop.set_value(true);
+	chassis.turnToPoint(45, 49,1000);
+	chassis.moveToPoint(45, 49, 3000, {.minSpeed = 50});
+	chassis.turnToHeading(95, 1000);
+	chassis.moveToPoint(58, 49, 3000);
+	pros::delay(1000);
+	chassis.moveToPoint(26, 48.8,3000, {.forwards = false});
+	pros::delay(1600);
+	ballstop.set_value(true);
 }
 
 void opcontrol() {
